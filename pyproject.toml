@@ -21,7 +21,7 @@ dependencies = [
     "djangorestframework-simplejwt==5.5.1",
     "djangorestframework-stubs>=3.16.9",
     "hyperlink==21.0.0",
-    "idna==3.21",
+    "idna==3.22",
     "incremental==24.11.0",
     "pillow==13.0.0",
     "pyasn1==0.6.5",
